@@ -1,6 +1,0 @@
-build/
-Payload/
-*.ipa
-iOS6.xcodeproj/
-Info.plist
-.DS_Store
